@@ -10,23 +10,23 @@
 # notarized for exactly these four targets. `brew install` should not take
 # minutes to do again, worse, what a download does in seconds.
 #
-# GENERATED for srelens-v0.18.0 — do not edit by hand.
+# GENERATED for srelens-v0.19.0 — do not edit by hand.
 # Rendered from packaging/homebrew/srectl.rb in srelens/srelens by
 # packaging/homebrew/render.mjs, using that release's published SHA256SUMS.
 class Srectl < Formula
   desc "Kubernetes control room in your terminal, built in Rust with k9s navigation"
   homepage "https://github.com/srelens/srelens"
-  version "0.18.0"
+  version "0.19.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/srelens/srelens/releases/download/srelens-v0.18.0/srectl-0.18.0-aarch64-apple-darwin.tar.gz"
-      sha256 "793dec169c79f9671dca971492c534491a4b16cd944a4ee1ba10d15225c2d709"
+      url "https://github.com/srelens/srelens/releases/download/srelens-v0.19.0/srectl-0.19.0-aarch64-apple-darwin.tar.gz"
+      sha256 "abb82141e72dbdf6331312408c002a4a3a1f3054888a0b6524057ec970dd3f90"
     end
     on_intel do
-      url "https://github.com/srelens/srelens/releases/download/srelens-v0.18.0/srectl-0.18.0-x86_64-apple-darwin.tar.gz"
-      sha256 "0e6ee845d589b95630bc52ddc018d6d38c22212538efc4b2f7d35525e12661ab"
+      url "https://github.com/srelens/srelens/releases/download/srelens-v0.19.0/srectl-0.19.0-x86_64-apple-darwin.tar.gz"
+      sha256 "ed9f2b17946bc311237a3c3db1a8a6cba7b8c6a2309468dcb639187db9318af0"
     end
   end
 
@@ -45,12 +45,12 @@ class Srectl < Formula
   # client that spends its time waiting on an API server.
   on_linux do
     on_arm do
-      url "https://github.com/srelens/srelens/releases/download/srelens-v0.18.0/srectl-0.18.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "9b6578576cd426fe92011ab77569283f03adc6b44f902feae99e3ce0dfae103d"
+      url "https://github.com/srelens/srelens/releases/download/srelens-v0.19.0/srectl-0.19.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b8476211e10420af2aa6e5f9e8e4f6d9c35237ec52669da0f6f118ec7636b9eb"
     end
     on_intel do
-      url "https://github.com/srelens/srelens/releases/download/srelens-v0.18.0/srectl-0.18.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "73568f2fdb71ae8da8180eaca4f44c921a05979e57fd18be7328c6cb8b778a02"
+      url "https://github.com/srelens/srelens/releases/download/srelens-v0.19.0/srectl-0.19.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "662772d188f969968d4cc8beb0721a0c89986f958980e5f2bb02fe5d56398769"
     end
   end
 
